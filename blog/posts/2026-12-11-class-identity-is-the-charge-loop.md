@@ -4,9 +4,9 @@ date: 2026-12-11
 project: pulse-hero
 topics: [Combat Design, Systems Design, Balancing]
 summary: What makes 13 classes feel different in a turn-based RPG? Not who owns the dispel. How each class charges its signature move.
-cover: assets/images/projects/pulsehero-4.jpg
-cover_alt: Pulse Hero screens showing challenges and turn-based combat
-cover_caption: Pulse Hero's turn-based combat, where each class charges its Signature its own way.
+cover: assets/images/projects/pulsehero-classes-cover.jpg
+cover_alt: Class art of the Guardian with a tower shield, the Scout with a bow and the Trickster holding a mask
+cover_caption: Three of Pulse Hero's 13 classes: the Guardian, the Scout and the Trickster.
 decision: A class is defined by how it charges its Signature (its Pulse trigger), not by owning exclusive verbs like dispel, taunt or interrupt. Verbs can appear on any class's skill ladder.
 why: Exclusive verbs are scarcity, not identity, and protecting them kept forcing fixes that narrowed builds.
 cost: Borrowed verbs change the balance of every class that can take them, so rock-paper-scissors has to be measured, not assumed.
@@ -48,8 +48,18 @@ It isn't. It's scarcity.
 Every class builds up **Pulse** to fire its Signature, and each one builds it under a different
 condition. That condition is the identity:
 
-- **The Guardian charges by taking hits.** It wants to be attacked.
-- **The Scout charges when a Marked target takes damage.** It sets up, then pays off.
+- **The Guardian charges when its shield absorbs a hit.** It has to be armed before the blow lands: a
+  shield nobody hits is a turn thrown away.
+- **The Scout charges when its Marked target takes damage**, from any source, and more when an ally
+  deals it. It chooses the prey, and the team brings it down.
+- **The Trickster charges by acting before its target** in the round. Its kit pushes enemies down the
+  initiative track to keep that true.
+
+![The Guardian, the Scout and the Trickster, each with its line and the condition that charges its Pulse](assets/images/projects/pulsehero-classes-charge.jpg)
+*Same game, three charge rules. Each one asks the player a different question every turn.*
+
+The triggers have been sharpened since that note. The Guardian, for example, first charged by simply
+taking hits; now only the damage its shield stops counts. The identity held. The rule got more precise.
 
 Two classes with the same verbs but different charge rules play completely differently. Two classes with
 different verbs but the same charge rule feel like reskins.
