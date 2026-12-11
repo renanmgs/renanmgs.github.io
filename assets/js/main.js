@@ -233,11 +233,16 @@ function initProjectCarousels() {
     function goToSlide(index) {
       slides[currentIndex].classList.remove('active');
       dots[currentIndex].classList.remove('active');
-      
+      if (slides[currentIndex].tagName === 'VIDEO') slides[currentIndex].pause();
+
       currentIndex = index;
-      
+
       slides[currentIndex].classList.add('active');
       dots[currentIndex].classList.add('active');
+      if (slides[currentIndex].tagName === 'VIDEO') {
+        slides[currentIndex].currentTime = 0;
+        slides[currentIndex].play().catch(() => {});
+      }
       
       // Reset timer when manually navigating
       resetAutoplay();
@@ -248,11 +253,14 @@ function initProjectCarousels() {
       goToSlide(next);
     }
     
+    // Each slide can set its own time on screen with data-duration (e.g. a video's length)
     function startAutoplay() {
-      if (autoplayTimer) clearInterval(autoplayTimer);
-      autoplayTimer = setInterval(() => {
-        if (!isPaused) nextSlide();
-      }, interval);
+      if (autoplayTimer) clearTimeout(autoplayTimer);
+      const duration = parseInt(slides[currentIndex].dataset.duration) || interval;
+      autoplayTimer = setTimeout(() => {
+        if (isPaused) startAutoplay();
+        else nextSlide();
+      }, duration);
     }
     
     function resetAutoplay() {
@@ -277,11 +285,11 @@ function initProjectCarousels() {
         if (entry.isIntersecting) {
           startAutoplay();
         } else {
-          if (autoplayTimer) clearInterval(autoplayTimer);
+          if (autoplayTimer) clearTimeout(autoplayTimer);
         }
       });
     }, { threshold: 0.1 });
-    
+
     observer.observe(carousel);
   });
 }

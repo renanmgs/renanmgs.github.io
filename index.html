@@ -59,6 +59,7 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/blog.css?v=20261211">
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml"
@@ -78,6 +79,7 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#design-notes">Design Notes</a></li>
                 <li><a href="#articles">Articles</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -223,6 +225,96 @@
 
                 <div class="spotlight-card fade-in">
                     <div class="spotlight-media">
+                        <div class="project-carousel" data-interval="6000">
+                            <div class="carousel-slides">
+                                <video src="assets/videos/morningstar-demo.mp4"
+                                    poster="assets/images/projects/morningstar-demo-poster.jpg"
+                                    class="carousel-slide active" data-duration="8400" autoplay muted loop playsinline
+                                    preload="metadata"
+                                    aria-label="The Morning Star - In-engine demo in Unity: the apprentice walking the riverbank"></video>
+                                <img src="assets/images/projects/morningstar-boat-1894.jpg"
+                                    alt="The Morning Star - The real boat as it originally looked in 1894, one cabin deck with people on the roof (White Estate Collection, museum panel)" class="carousel-slide">
+                                <img src="assets/images/projects/morningstar-hearts.jpg"
+                                    alt="The Morning Star - Pitch deck: three hearts guide every decision — quiet wonder and hope that takes courage (emotional), useful hands (mechanical), light down the river (narrative)" class="carousel-slide">
+                                <img src="assets/images/projects/morningstar-tools.jpg"
+                                    alt="The Morning Star - Pitch deck: few tools, many uses — slingshot, rope and the candidate tools, work stations and tool belt rules" class="carousel-slide">
+                            </div>
+                            <div class="carousel-dots"></div>
+                        </div>
+                    </div>
+                    <div class="spotlight-content">
+                        <div class="spotlight-badge">Game Design · Level Design · Creative Direction</div>
+                        <h3>The Morning Star</h3>
+                        <p class="spotlight-tagline">A cozy narrative adventure aboard a real 1894 mission steamboat —
+                            my newest project, in production now in Unity for mobile and PC.</p>
+                        <p>
+                            The player is a 13-year-old apprentice aboard the Morning Star, the steamboat J. Edson White
+                            built in 1894 as a floating home, chapel, school and print shop for a mission to Black
+                            communities in the American South. Help build the boat, explore every riverbank with a
+                            slingshot and a rope, and earn the stories that make the journey bigger than the boat.
+                        </p>
+                        <p>
+                            I'm the creative director and lead developer: I propose the game design, level design and
+                            production plan, and build the game's systems in Unity. Every decision answers to three
+                            hearts — the emotional heart (<strong>quiet wonder</strong> and <strong>hope that takes
+                            courage</strong>), the mechanical heart (<strong>useful hands</strong>) and the narrative
+                            heart (<strong>light down the river</strong>) — and to hard rules for a 10–15 audience: no fail
+                            states, no timers, core puzzles solvable in one to three minutes, and every historical
+                            claim backed by a source.
+                        </p>
+                        <div class="spotlight-metrics">
+                            <div class="spotlight-metric">
+                                <span class="spotlight-metric-number">12</span>
+                                <span class="spotlight-metric-label">Chapters Planned</span>
+                            </div>
+                            <div class="spotlight-metric">
+                                <span class="spotlight-metric-number">0</span>
+                                <span class="spotlight-metric-label">Fail States</span>
+                            </div>
+                            <div class="spotlight-metric">
+                                <span class="spotlight-metric-number">3K+</span>
+                                <span class="spotlight-metric-label">Automated Tests</span>
+                            </div>
+                            <div class="spotlight-metric">
+                                <span class="spotlight-metric-number">5</span>
+                                <span class="spotlight-metric-label">Launch Languages</span>
+                            </div>
+                        </div>
+                        <div class="spotlight-features">
+                            <h4>What I Design and Build</h4>
+                            <ul>
+                                <li>The core loop — gather, carry, build, cook and deliver — where the hull visibly grows as the wood arrives and every chapter ends with a story the player earned through work</li>
+                                <li>A tool belt of a few tools with many uses (rope, slingshot, saw, hammer): at most one new tool per chapter, and a new use beats a new single-use item</li>
+                                <li>A room-by-room Build system from blueprints, living towns with townspeople on routines, and cooking at a wood stove</li>
+                                <li>Learning through story: check-ins woven into normal dialogue, never a quiz screen, with read-aloud for every line of text</li>
+                                <li>A gated production roadmap to a free public demo of Chapters 1 and 2 in September 2027, mobile-first from day one</li>
+                            </ul>
+                        </div>
+                        <div class="project-tech">
+                            <span>Game Design</span>
+                            <span>Level Design</span>
+                            <span>Narrative Design</span>
+                            <span>Puzzle Design</span>
+                            <span>Creative Direction</span>
+                            <span>Unity</span>
+                            <span>C#</span>
+                            <span>Mobile</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="blog/?project=morning-star">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                </svg>
+                                Read the design notes
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spotlight-card fade-in">
+                    <div class="spotlight-media">
                         <div class="project-carousel" data-interval="4500">
                             <div class="carousel-slides">
                                 <img src="assets/images/projects/pulsehero-1.jpg"
@@ -241,7 +333,7 @@
                         <div class="spotlight-badge">Game Design · Systems Design</div>
                         <h3>Pulse Hero</h3>
                         <p class="spotlight-tagline">A fitness RPG that turns real-world training into character
-                            progression — my current project, launching on Android and iOS.</p>
+                            progression — also in active development, launching on Android and iOS.</p>
                         <p>
                             Steps and workouts become XP, loot and progression. I design the game — classes, skills,
                             combat, economy, progression and season structure — and build it end to end, from the
@@ -289,6 +381,16 @@
                             <span>.NET 9</span>
                             <span>MongoDB</span>
                             <span>WebSockets</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="blog/?project=pulse-hero">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                </svg>
+                                Read the design notes
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -899,6 +1001,7 @@
                         <h3>Freelance — Game &amp; Real-Time Developer</h3>
                         <h4>Self-Employed</h4>
                         <ul>
+                            <li>Directing and building The Morning Star, a cozy narrative adventure in Unity for ages 10–15 — game design, level design, systems and production plan to a public demo</li>
                             <li>Designing and building Pulse Hero, a fitness RPG with a server-authoritative .NET backend — game design, systems design, client development and launch</li>
                             <li>Delivered corporate VR projects for clients like Tracbel (Volvo) and SESI</li>
                             <li>Developed multiplayer VR demos, gamified training simulations, and learning platforms</li>
@@ -928,6 +1031,25 @@
     </section>
 
     <!-- Articles Section -->
+    <section class="design-notes" id="design-notes">
+        <div class="container">
+            <h2 class="section-title fade-in">Design Notes</h2>
+            <p class="section-intro fade-in">
+                Real decisions from the games I'm building: the problem, what I chose, why, and what it cost.
+            </p>
+            <div class="post-grid fade-in">
+                <!-- BLOG:LATEST:START -->
+<article class="post-card" data-project="morning-star" data-topics="level-design art-direction historical-research"><a class="post-card-link" href="blog/when-the-photograph-disagrees-with-the-concept-art/"><div class="post-card-image"><img src="assets/images/projects/morningstar-boat-1894.jpg" alt="Sepia photograph of the Morning Star in 1894, one long white cabin deck with people standing on the railed roof" loading="lazy"></div><div class="post-card-body"><div class="post-card-meta"><span class="post-project">The Morning Star</span><span>Dec 11, 2026 · 5 min read</span></div><h3>When the photograph disagrees with the concept art</h3><p>The Morning Star is a real boat from 1894. The concept art showed it as it looked years later, so I rebuilt it from a museum photograph.</p><div class="post-card-topics"><span>Level Design</span><span>Art Direction</span><span>Historical Research</span></div></div></a></article>
+<article class="post-card" data-project="pulse-hero" data-topics="game-design economy-monetization systems-design"><a class="post-card-link" href="blog/the-workout-guides-the-rpg/"><div class="post-card-image"><img src="assets/images/projects/pulsehero-2.jpg" alt="Pulse Hero screens showing missions, training and workouts" loading="lazy"></div><div class="post-card-body"><div class="post-card-meta"><span class="post-project">Pulse Hero</span><span>Dec 11, 2026 · 3 min read</span></div><h3>The workout guides the RPG, never the other way around</h3><p>In a fitness RPG, what should a real workout be worth in a fight? A small, short, measured edge, and nothing that money can buy instead.</p><div class="post-card-topics"><span>Game Design</span><span>Economy &amp; Monetization</span><span>Systems Design</span></div></div></a></article>
+<article class="post-card" data-project="morning-star" data-topics="game-design systems-design level-design"><a class="post-card-link" href="blog/no-fail-states-is-not-no-challenge/"><div class="post-card-image"><img src="assets/images/projects/morningstar-demo-poster.jpg" alt="The apprentice on a riverbank path in the Unity build of The Morning Star" loading="lazy"></div><div class="post-card-body"><div class="post-card-meta"><span class="post-project">The Morning Star</span><span>Dec 11, 2026 · 5 min read</span></div><h3>No fail states is not the same as no challenge</h3><p>How I gave a game for 10-year-olds real obstacles to plan around, without ever letting the player fail.</p><div class="post-card-topics"><span>Game Design</span><span>Systems Design</span><span>Level Design</span></div></div></a></article>
+                <!-- BLOG:LATEST:END -->
+            </div>
+            <div class="design-notes-more fade-in">
+                <a href="blog/" class="btn btn-secondary">All design notes</a>
+            </div>
+        </div>
+    </section>
+
     <section class="articles" id="articles">
         <div class="container">
             <h2 class="section-title fade-in">Published Articles</h2>
@@ -1069,7 +1191,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js?v=20261211"></script>
 </body>
 
 </html>
