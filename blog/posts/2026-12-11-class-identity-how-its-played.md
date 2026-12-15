@@ -9,7 +9,7 @@ cover_alt: Class art of the Guardian with a tower shield, the Scout with a bow a
 cover_caption: Three of Pulse Hero's 13 classes: the Guardian, the Scout and the Trickster.
 decision: Each class's identity is in the condition it has to meet to build Pulse. The verb is just a tool.
 why: With exclusive verbs, either the verbs became way too scarce, or a class lost its identity when another class took its verb. And in a talent tree there's always one build better than the others, and what should be variety becomes just a formality.
-cost: I had to give up the talent tree, a format I really like. And all this depth creates another problem: not everyone at the gym wants that much depth.
+cost: Not everyone at the gym wants that much depth.
 ---
 
 Pulse Hero is an ambitious project that wants to merge fitness with nerdery. In it, you are able to choose one of the 13 classes, and even mix them together to create something with your own identity. As you can imagine, this comes with a lot of challenges, and here in this article I would like to explain what I finally did and how I think that it resolves most of the problems.
