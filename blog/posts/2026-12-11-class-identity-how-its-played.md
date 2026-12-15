@@ -58,7 +58,7 @@ So, what did I come up with? The verb is just a tool. The verbs a class uses are
 
 ### The Signature and Pulse
 
-It's the Signature that gives the class its power, under a specific condition. It's not a condition like "first do A, then do B, and then you can cast it". No. It's a skill that rewards your play style, if you play the way the class is meant to be played.
+It's the Signature that gives the class its power, under a specific condition. It's not a condition like "first do A, then do B, and then you can cast it". No. It's a skill that rewards your play style, provided you meet a certain criterion.
 
 :::rule
 Strong skills should always be conditional.
