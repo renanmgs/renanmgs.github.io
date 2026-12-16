@@ -353,7 +353,7 @@ def build(include_drafts):
             title=html.escape(post.title),
             summary=html.escape(post.summary, quote=True),
             url=f"{SITE_URL}/blog/{post.slug}/",
-            og_image=f"{SITE_URL}/{cover}" if cover else f"{SITE_URL}/assets/images/profile.png",
+            og_image=f"{SITE_URL}/{cover}" if cover else f"{SITE_URL}/assets/images/profile.jpg",
             date_iso=post.date.isoformat(),
             date_label=post.date_label,
             minutes=post.minutes,
