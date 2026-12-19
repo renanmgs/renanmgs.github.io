@@ -17,6 +17,7 @@ ASSETS = HERE.parent.parent / "assets"
 
 CVS = {
     "gamedev-en.html": "Renan_Macedo_GameDev_CV_EN.pdf",
+    "gamedev-ats-en.html": "Renan_Macedo_GameDesign_CV_ATS_EN.pdf",
     "international-en.html": "Renan_Macedo_CV_International.pdf",
     "pt-br.html": "Renan_Macedo_CV_PTBR.pdf",
     "flutter-en.html": "Renan_Macedo_Flutter_CV_EN.pdf",

@@ -1164,6 +1164,18 @@ section {
   font-size: 2.5rem;
 }
 
+.education-logo {
+  background: none;
+  overflow: hidden;
+}
+
+.education-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .education-info h3 {
   margin-bottom: 0.25rem;
 }
