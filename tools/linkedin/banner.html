@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- LinkedIn cover, 1584 x 396. Build with: python tools/linkedin/make_banner.py
+     Only art that is already public, one image per project. No name, role or link:
+     the profile shows those right below the cover.
+     On desktop the profile photo covers x 48-367 from y 201 down, so that corner
+     holds nothing that matters and every caption sits at the top. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LinkedIn cover</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=block" rel="stylesheet">
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1584px; height: 396px; overflow: hidden; background: #0a0a0f; }
+  body { position: relative; font-family: Inter, sans-serif; }
+  /* --l and --r are the panel edges at mid height; each edge leans 48px. */
+  .panel {
+    position: absolute; top: 0; height: 396px;
+    left: calc(var(--l) - 24px); width: calc(var(--r) - var(--l) + 48px);
+    clip-path: polygon(48px 0, 100% 0, calc(100% - 48px) 100%, 0 100%);
+    background-repeat: no-repeat;
+  }
+  .first { clip-path: polygon(0 0, 100% 0, calc(100% - 48px) 100%, 0 100%); }
+  .last  { clip-path: polygon(48px 0, 100% 0, 100% 100%, 0 100%); }
+  .shade::after {
+    content: ""; position: absolute; inset: 0 0 auto; height: 170px;
+    background: linear-gradient(rgb(5 5 10 / .82), rgb(5 5 10 / .5) 50%, transparent);
+  }
+  .deep::after { background: linear-gradient(rgb(5 5 10 / .96), rgb(5 5 10 / .88) 45%, transparent); }
+  /* Pulse Hero: the app's own exercise art, over the dimmed phone screen. */
+  .dim { position: absolute; left: 0; top: 0; width: 200px; height: 396px;
+    background: linear-gradient(90deg, rgb(10 12 24 / .52) 78%, transparent); }
+  .exercise { position: absolute; height: 280px; left: 8px; top: 104px;
+    filter: drop-shadow(0 3px 8px rgb(0 0 0 / .75)); }
+  .caption { position: absolute; top: 22px; color: #fff; white-space: nowrap; }
+  .caption b { display: block; font-size: 29px; line-height: 35px; font-weight: 700; letter-spacing: -.01em; }
+  .caption span { font-size: 19px; line-height: 25px; font-weight: 500; color: #e4e4ec; }
+</style>
+</head>
+<body>
+  <div class="panel shade first" style="--r:246px; left:0; width:270px;
+    background-image:url(../../assets/images/projects/lake-1.jpg); background-size:auto 600px; background-position:-282px -186px"></div>
+  <div class="panel shade" style="--l:254px; --r:486px;
+    background-image:url(../../assets/images/projects/tracbel-4.jpg); background-size:auto 480px; background-position:-160px -76px"></div>
+  <div class="panel shade" style="--l:494px; --r:732px;
+    background-image:url(../../assets/images/projects/ajornada-2.jpg); background-size:auto 480px; background-position:-398px -10px"></div>
+  <div class="panel shade deep" style="--l:740px; --r:1022px;
+    background-image:url(../../assets/images/projects/pulsehero-1.jpg); background-size:auto 520px; background-position:-560px -72px">
+    <i class="dim"></i><img class="exercise" src="pulse-hero-deadlift.webp" alt=""></div>
+  <div class="panel shade" style="--l:1030px; --r:1306px;
+    background-image:url(../../assets/images/projects/morningstar-demo-poster.jpg); background-size:auto 440px; background-position:-214px -30px"></div>
+  <div class="panel shade last" style="--l:1314px; --r:1560px;
+    background-image:url(boss-hustle-lava-arena.webp); background-size:auto 470px; background-position:-181px -20px"></div>
+
+  <div class="caption" style="left:24px"><b>Procedural Lake</b><span>Unreal Engine 5 · PCG</span></div>
+  <div class="caption" style="left:288px"><b>Tracbel VR</b><span>Volvo VR showroom</span></div>
+  <div class="caption" style="left:528px"><b>A Jornada</b><span>Puzzle game · shipped</span></div>
+  <div class="caption" style="left:774px"><b>Pulse Hero</b><span>Fitness RPG · iOS &amp; Android</span></div>
+  <div class="caption" style="left:1064px"><b>The Morning Star</b><span>Adventure · in production</span></div>
+  <div class="caption" style="left:1350px"><b>Boss Hustle</b><span>Fighter · prototype</span></div>
+</body>
+</html>
