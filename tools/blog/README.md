@@ -24,7 +24,7 @@ Para revisar um post antes de publicar, coloque `draft: true` no cabeçalho e ro
 ---
 title: Título do post
 date: 2026-12-11
-project: morning-star            # ou pulse-hero (projetos novos: PROJECTS em build_blog.py)
+project: morning-star            # ou pulse-hero, game-analysis (projetos novos: PROJECTS em build_blog.py)
 topics: [Game Design, Level Design]
 summary: Uma ou duas frases. Aparece no card, na busca e no link compartilhado.
 cover: assets/images/projects/imagem.jpg

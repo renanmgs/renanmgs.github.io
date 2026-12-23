@@ -29,6 +29,7 @@ SITE_URL = "https://renanmgs.github.io"
 PROJECTS = {
     "morning-star": {"name": "The Morning Star", "short": "Morning Star"},
     "pulse-hero": {"name": "Pulse Hero", "short": "Pulse Hero"},
+    "game-analysis": {"name": "Game Analysis", "short": "Game Analysis"},
 }
 
 LATEST_ON_HOME = 3
