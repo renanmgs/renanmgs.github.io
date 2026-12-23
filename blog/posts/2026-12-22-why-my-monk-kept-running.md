@@ -4,6 +4,9 @@ date: 2026-12-22
 project: game-analysis
 topics: [Combat Design, Systems Design]
 summary: I picked the Monk because I wanted to dance between enemies like Bruce Lee, and I spent two sessions running away from them. This is what made me kite, what I got wrong, and the basic attack I would try.
+cover: assets/images/articles/poe2-monk/cover.jpg
+cover_alt: Path of Exile 2 art of the Monk meditating between rock walls, arms open, with carved stones floating around him
+cover_caption: The Monk, from Path of Exile 2. Art © Grinding Gear Games.
 decision: If it were my call, the Monk's basic attack would be a three-hit dance through the crowd: spin in, spin back, and thrust in a straight line.
 why: The basic attack is probably what you use the most, and for me it was the least satisfying part of the class. While you wait for the skills that really matter, you kite.
 cost: Risk. Today, going into the middle of the group to get a charge is a bet. With this attack you get in and out much more easily, and part of that tension is gone.
