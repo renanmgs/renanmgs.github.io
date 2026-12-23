@@ -15,7 +15,7 @@ draft: false
 
 This week I challenged myself to play Path of Exile 2. I know some people who are really big fans of the series, but I was never a big fan, and in this article I want to understand a little bit of why.
 
-RPG is my favorite genre, I'm a really big fan of it. I like games like Dark Souls a lot, which build a sad and lonely atmosphere with a big challenge, and Path of Exile seems to want to transmit that same idea. Only, of course, as a direct competitor to Diablo. And, to be honest, I never managed to get into Diablo or PoE 1. I don't know why, but clicking to attack doesn't feel that intuitive to me. There's something there that doesn't grab me.
+RPG is my favorite genre, I'm a really big fan of it. I like games like Dark Souls a lot, which build a sad and lonely atmosphere with a big challenge, and Path of Exile seems to want to transmit that same idea. Only, of course, as a direct competitor to Diablo. And, to be honest, I never managed to get into Diablo or PoE 1. There's something there that doesn't grab me.
 
 But I want to leave all of that aside and think about the game itself: what it offers, what it wants to transmit, and what I, as a player, would expect to find in it.
 
