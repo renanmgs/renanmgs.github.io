@@ -75,6 +75,49 @@ filtros da lista: use sempre a mesma grafia (por exemplo `Game Design`, `Systems
 
 Caminhos de imagem são escritos a partir da raiz do site (`assets/...`); o script ajusta.
 
+## Animações
+
+As análises de jogo explicam as mecânicas com animações simples, sempre no mesmo formato, para
+os artigos ficarem consistentes. As peças comuns ficam em `art.py`.
+
+**O visual**
+
+- Vista de cima, com cada personagem num círculo e um rosto de desenho simples no meio.
+- Fundo escuro com pontinhos e uma faixa embaixo para a legenda. Tamanho 600 × 330.
+- As cores têm sempre o mesmo significado:
+  - âmbar: o jogador, o que ele faz e o rastro dele;
+  - vermelho: inimigos, vida e perigo;
+  - azul: cargas, energia e o que elas ativam;
+  - branco: comparação e referência.
+
+**O ritmo**
+
+- Uma ideia por animação, em loop de 8 a 14 segundos.
+- De 3 a 6 passos numerados. A legenda fica em inglês, com até umas 40 letras, para ser lida no
+  celular. Comparação lado a lado dispensa os números.
+- `poster` é o segundo que aparece parado para quem pediu menos movimento no aparelho. Escolha o
+  quadro que explica a ideia sozinho.
+
+**No post**
+
+- Só onde o movimento explica melhor que o texto: umas 3 a 5 por artigo.
+- Fica logo depois do parágrafo que ela ilustra, com a descrição começando em "Animation:" e uma
+  legenda de uma frase.
+
+**Como fazer uma nova**
+
+1. Crie `tools/blog/make_<post>_art.py`, com uma função por animação, usando
+   `make_poe2_monk_art.py` de exemplo.
+2. Importe tudo de `art.py`: `Scene`, `HERO`, `DOG`, `SHOOTER`, `GRUNT`, `BOSS`, `enemy`, `orbs`,
+   `cone_attack`. Se faltar um personagem, desenhe em `art.py`, no mesmo traço.
+3. Rode o script. Com `--sheet PASTA` ele também gera páginas com quadros parados, para revisar.
+4. No post, use como imagem:
+
+   ```markdown
+   ![Animation: o que acontece, passo a passo.](assets/images/articles/<post>/<nome>.svg)
+   *Uma frase com a ideia.*
+   ```
+
 ## O que o script gera
 
 - `blog/index.html`: a lista, com filtros por projeto e tópico (`blog/?project=pulse-hero`).

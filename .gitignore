@@ -1,2 +1,5 @@
 # Rascunhos dos posts do blog: ficam só no computador (com .nojekyll, tudo que é commitado fica público)
 blog/posts/rascunhos/
+
+# Cache do Python (os scripts de animação importam tools/blog/art.py)
+__pycache__/
