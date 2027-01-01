@@ -1,12 +1,12 @@
 ---
 title: Blue Prince: why I stopped before Room 46
-date: 2027-01-02
+date: 2027-01-01
 project: game-analysis
 topics: [Systems Design, Game Design]
 summary: I started Blue Prince loving the idea of choosing what is behind each door, and I stopped before finding out what is in Room 46. This is what wore me out, what the game gets right, and the two tools I would give the player.
 cover: assets/images/articles/blue-prince/cover.jpg
-cover_alt: The blueprint screen of Blue Prince on day 9, with the rooms I placed forming a path that stops two rows before the Antechamber
-cover_caption: The map of one of my runs. Screenshot from Blue Prince, © Dogubomb.
+cover_alt: Blue Prince art of a row of open doorways, one room inside the other, with a boy silhouetted against the light of the last door
+cover_caption: Art from Blue Prince, © Dogubomb.
 decision: If it were my call, you would mark two rooms you already know at the start of the day, so they are more likely to show up, and you would have a limited resource to rotate any room.
 why: Once I knew how the house worked, the solved puzzles were a formality, and the rooms I needed simply didn't come.
 cost: Unpredictability. The game could get easier, and people who like luck more than decisions lose something.
