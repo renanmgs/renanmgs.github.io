@@ -109,7 +109,8 @@ os artigos ficarem consistentes. As peças comuns ficam em `art.py`.
 1. Crie `tools/blog/make_<post>_art.py`, com uma função por animação, usando
    `make_poe2_monk_art.py` de exemplo.
 2. Importe tudo de `art.py`: `Scene`, `HERO`, `DOG`, `SHOOTER`, `GRUNT`, `BOSS`, `enemy`, `orbs`,
-   `cone_attack`. Se faltar um personagem, desenhe em `art.py`, no mesmo traço.
+   `cone_attack`; para jogos de tabuleiro ou de salas, `guest` (jogador com humor), `room`,
+   `MANSION`, `KEY`, `TRUNK`. Se faltar um personagem, desenhe em `art.py`, no mesmo traço.
 3. Rode o script. Com `--sheet PASTA` ele também gera páginas com quadros parados, para revisar.
 4. No post, use como imagem:
 

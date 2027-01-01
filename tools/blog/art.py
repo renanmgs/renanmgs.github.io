@@ -174,6 +174,34 @@ HAMMER = ('<path d="M0 0H52" stroke="#a86b32" stroke-width="7" stroke-linecap="r
 MARKER = (f'<circle r="21" fill="none" stroke="{CYAN}" stroke-width="3" stroke-dasharray="8 5"/>'
           f'<path d="M-7-37H7L0-27Z" fill="{CYAN}"/>')
 
+MANSION = (f'<path d="M-29-10L0-38 29-10Z" fill="#6b4a5e" stroke="{RED}" stroke-width="3" stroke-linejoin="round"/>'
+           f'<circle r="22" fill="#4a3a52" stroke="{RED}" stroke-width="3"/>{eyes(-8, 8, -3, 3.6, "#ffd76a")}'
+           '<path d="M-15-11l10 4M15-11l-10 4" stroke="#1b1210" stroke-width="3" stroke-linecap="round"/>'
+           '<path d="M-9 8Q0 15 9 8" stroke="#ffd76a" stroke-width="2.6" fill="none" stroke-linecap="round"/>')
+
+GUEST = (f'<circle r="20" fill="#f0c39a" stroke="{AMBER}" stroke-width="3.5"/>'
+         '<path d="M-18.3-2Q-19-18 0-18.3 19-18 18.3-2 13-9 5-9.5-6-9-18.3-2Z" fill="#3a2a22"/>')
+
+INK = 'stroke="#2b1d14" stroke-width="2.2" stroke-linecap="round" fill="none"'
+MOODS = {
+    "calm": eyes(-6, 7, 1) + f'<path d="M-3 10h7" {INK}/>',
+    "curious": eyes(-6, 7, 1, 3) + f'<path d="M-10-5l7-1M4-7l7 1" {INK}/><circle cx="1" cy="11" r="2.6" fill="#7a3f22"/>',
+    "happy": f'<path d="M-9 2q3-4 6 0M4 2q3-4 6 0" {INK}/><path d="M-6 7H8Q1 17-6 7Z" fill="#7a3f22"/>',
+    "bored": eyes(-6, 7, 2) + f'<path d="M-10 0h8M3 0h8M-4 11h9" {INK}/>',
+    "sad": eyes(-6, 7, 2) + f'<path d="M-11-2l7-4M12-2l-7-4M-4 12q5-5 9 0" {INK}/>',
+}
+
+KEY = (f'<circle r="8" fill="none" stroke="{AMBER}" stroke-width="5"/>'
+       f'<path d="M8 0H30M23 0v8M29 0v7" stroke="{AMBER}" stroke-width="5" stroke-linecap="round"/>')
+
+TRUNK = ('<rect x="-26" y="-6" width="52" height="26" rx="3" fill="#8a5a34" stroke="#1b1210" stroke-width="2.5"/>'
+         '<path d="M-26-6V-10Q-26-22-14-22H14Q26-22 26-10V-6Z" fill="#a86b32" stroke="#1b1210" stroke-width="2.5"/>'
+         '<rect x="-7" y="-10" width="14" height="14" rx="3" fill="#9aa0ad" stroke="#1b1210" stroke-width="2"/>')
+
+TRUNK_OPEN = ('<path d="M-26-8V-24Q-26-36-14-36H14Q26-36 26-24V-8Z" fill="#6f4526" stroke="#1b1210" stroke-width="2.5"/>'
+              f'<path d="M-20-7Q0-26 20-7Z" fill="{AMBER}"/>'
+              '<rect x="-26" y="-8" width="52" height="28" rx="3" fill="#8a5a34" stroke="#1b1210" stroke-width="2.5"/>')
+
 BOLTS = "".join(f'<path d="M{a} {b}l18 {c} 8-14 16 {c}" fill="none" stroke="#fff" stroke-width="3" '
                 'stroke-linejoin="round" stroke-linecap="round"/>' for a, b, c in ((60, -14, 8), (110, 22, 10), (128, -34, 6)))
 
@@ -182,6 +210,29 @@ def life(scene, track, y=-29):
     bar = scene.g(f'<rect width="30" height="5" rx="1.5" fill="{RED}"/>', x=-15, sx=track)
     return (f'<g transform="translate(0 {y})"><rect x="-17" y="-2" width="34" height="9" rx="3" fill="#000" '
             f'opacity=".6"/>{bar}</g>')
+
+
+def guest(scene, *moods):
+    """The player of the board-like games. moods: (time, name) pairs, names from MOODS; the first starts at 0."""
+    out = GUEST
+    for i, (t, mood) in enumerate(moods):
+        end = moods[i + 1][0] if i + 1 < len(moods) else None
+        keys = [(0, 1)] if i == 0 else switch((0, 0), (t, 1))
+        if end is not None:
+            keys += switch((end - 0.01, 1), (end, 0))
+        out += scene.g(MOODS[mood], o=keys)
+    return out
+
+
+def room(doors, size=92, stroke=TEXT, fill=PANEL, gap=30):
+    """A square room seen from above, centered on 0,0. doors: sides with an opening, from "LRUD"."""
+    h, g = size / 2 - 3, gap / 2
+    walls = ""
+    for side, turn in (("U", 0), ("R", 90), ("D", 180), ("L", 270)):
+        d = f"M{-h} {-h}H{-g}M{g} {-h}H{h}" if side in doors else f"M{-h} {-h}H{h}"
+        walls += f'<path d="{d}" transform="rotate({turn})"/>'
+    return (f'<rect x="{-h}" y="{-h}" width="{2 * h}" height="{2 * h}" fill="{fill}"/>'
+            f'<g stroke="{stroke}" stroke-width="6" stroke-linecap="round" fill="none">{walls}</g>')
 
 
 def enemy(scene, art, x, y, dies=None, hits=(), hp=None, marked=None):
